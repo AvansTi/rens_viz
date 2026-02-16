@@ -1,14 +1,14 @@
 <?xml version="1.0"?>
 <?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
 <package format="3">
-    <name>linorobot2_viz</name>
+    <name>rens_viz</name>
     <version>0.0.0</version>
     <description>Helper Package for Visualization</description>
-    <maintainer email="jimenojmm@gmail.com">Juan Miguel Jimeno</maintainer>
+    <maintainer email="f.steffers@avans.nl">Frido Steffers</maintainer>
     <license>Apache 2.0</license>
     <url type="website">linorobot.org</url>
-    <url type="repository">https://github.com/linorobot/linorobot2</url>
-    <url type="bugtracker">https://github.com/linorobot/linorobot2/issues</url>
+    <url type="repository">https://github.com/AvansTI/rens_viz</url>
+    <url type="bugtracker">https://github.com/AvansTI/rens_viz/issues</url>
     <buildtool_depend>ament_cmake</buildtool_depend>
     <exec_depend>rviz2</exec_depend>
     <export>

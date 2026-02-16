@@ -7,7 +7,7 @@ from launch_ros.substitutions import FindPackageShare
 
 def generate_launch_description():
     rviz_config_path = PathJoinSubstitution(
-        [FindPackageShare('linorobot2_viz'), 'rviz', 'linorobot2_slam.rviz']
+        [FindPackageShare('rens_viz'), 'rviz', 'rens_slam.rviz']
     )
 
     return LaunchDescription([

@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.5)
-project(linorobot2_viz)
+project(rens_viz)
 
 find_package(ament_cmake REQUIRED)
 
